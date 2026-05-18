@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Alex Carter</title>
+  <meta name="description" content="Get in touch with Alex Carter — open to full-time, freelance, and contract opportunities." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">AC.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <span class="toggle-icon">&#9728;</span>
+          <span class="toggle-icon-dark">&#9790;</span>
+        </button>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <span class="section-label">Get In Touch</span>
+      <h1 class="section-title" style="margin-top:0.8rem;">Let's <span class="gradient-text">Work Together</span></h1>
+      <p class="section-desc">Open to full-time roles, freelance projects, and exciting collaborations. Drop me a message!</p>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Info -->
+        <div class="reveal">
+          <h2 class="contact-info-title">Let's Start a Conversation</h2>
+          <p class="contact-info-desc">
+            Whether you have a project idea, a job opportunity, or just want to say hi &mdash; my inbox is always open.
+            I typically respond within 24 hours. Looking forward to hearing from you!
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">&#9993;</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">alex.carter@email.com</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">&#127757;</div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-value">Remote &bull; Open to Relocation</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">&#128222;</div>
+              <div>
+                <div class="contact-item-label">Availability</div>
+                <div class="contact-item-value">Open to Opportunities</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">&#9200;</div>
+              <div>
+                <div class="contact-item-label">Response Time</div>
+                <div class="contact-item-value">Within 24 Hours</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-bottom:1rem;">
+            <div class="footer-nav-title" style="margin-bottom:1rem;">Find Me Online</div>
+            <div class="social-links">
+              <a href="#" class="social-link" title="GitHub">&#128025;</a>
+              <a href="#" class="social-link" title="LinkedIn">&#128188;</a>
+              <a href="#" class="social-link" title="Twitter">&#128038;</a>
+              <a href="#" class="social-link" title="DEV.to">&#128221;</a>
+            </div>
+          </div>
+
+          <!-- Availability card -->
+          <div style="margin-top:2rem; padding:1.5rem; background:var(--bg-card); border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow);">
+            <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;">
+              <div style="width:12px;height:12px;border-radius:50%;background:var(--accent-2);animation:pulse 2s infinite;"></div>
+              <span style="font-weight:700;font-size:1rem;">Currently Available</span>
+            </div>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;">
+              I'm actively looking for new opportunities in <strong style="color:var(--text-primary);">Full-Stack Engineering</strong>,
+              <strong style="color:var(--text-primary);">Blockchain Development</strong>, or
+              <strong style="color:var(--text-primary);">AI/ML Engineering</strong> roles.
+              Remote-first preferred, open to hybrid.
+            </p>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="reveal reveal-delay-1">
+          <div class="contact-form">
+            <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1.5rem;">Send a Message</h3>
+
+            <form id="contactForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="fname">First Name *</label>
+                  <input type="text" id="fname" name="fname" placeholder="John" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name *</label>
+                  <input type="text" id="lname" name="lname" placeholder="Doe" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" placeholder="john@company.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="company">Company / Organization</label>
+                  <input type="text" id="company" name="company" placeholder="Acme Inc. (optional)" />
+                </div>
+                <div class="form-group full">
+                  <label for="subject">Subject *</label>
+                  <select id="subject" name="subject" required>
+                    <option value="" disabled selected>What is this about?</option>
+                    <option value="fulltime">Full-time Job Opportunity</option>
+                    <option value="freelance">Freelance / Contract Project</option>
+                    <option value="blockchain">Blockchain Development</option>
+                    <option value="ai">AI / LangChain / RAG Project</option>
+                    <option value="collab">Open Source Collaboration</option>
+                    <option value="other">Just Saying Hi</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label for="message">Message *</label>
+                  <textarea id="message" name="message" placeholder="Tell me about your project or opportunity. The more detail, the better I can help..." required></textarea>
+                </div>
+                <div class="form-group full">
+                  <label for="budget">Budget Range (for projects)</label>
+                  <select id="budget" name="budget">
+                    <option value="" selected>Select a range (optional)</option>
+                    <option value="small">Under $5,000</option>
+                    <option value="medium">$5,000 &mdash; $20,000</option>
+                    <option value="large">$20,000 &mdash; $50,000</option>
+                    <option value="enterprise">$50,000+</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                Send Message &rarr;
+              </button>
+            </form>
+
+            <!-- Success State -->
+            <div id="formSuccess" class="form-success">
+              <div class="form-success-icon">&#10003;</div>
+              <div class="form-success-title">Message Sent Successfully!</div>
+              <p class="form-success-desc">
+                Thanks for reaching out! I'll review your message and get back to you within 24 hours.
+              </p>
+              <button onclick="location.reload()" class="btn btn-outline" style="margin-top:1.5rem;">Send Another Message</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Common <span class="gradient-text">Questions</span></h2>
+      </div>
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem; max-width:900px; margin:0 auto;">
+
+        <div class="stat-card reveal" style="text-align:left; padding:1.5rem;">
+          <div style="font-weight:700;margin-bottom:0.5rem;font-size:1rem;">Are you open to remote work?</div>
+          <div style="color:var(--text-secondary);font-size:0.92rem;line-height:1.7;">Yes! I'm primarily remote and have worked with international teams across time zones for 3+ years.</div>
+        </div>
+
+        <div class="stat-card reveal reveal-delay-1" style="text-align:left; padding:1.5rem;">
+          <div style="font-weight:700;margin-bottom:0.5rem;font-size:1rem;">What engagement types do you take?</div>
+          <div style="color:var(--text-secondary);font-size:0.92rem;line-height:1.7;">Full-time employment, long-term freelance contracts, and focused project-based engagements.</div>
+        </div>
+
+        <div class="stat-card reveal reveal-delay-2" style="text-align:left; padding:1.5rem;">
+          <div style="font-weight:700;margin-bottom:0.5rem;font-size:1rem;">How soon can you start?</div>
+          <div style="color:var(--text-secondary);font-size:0.92rem;line-height:1.7;">I can typically start within 1&ndash;2 weeks for new engagements depending on project scope.</div>
+        </div>
+
+        <div class="stat-card reveal reveal-delay-3" style="text-align:left; padding:1.5rem;">
+          <div style="font-weight:700;margin-bottom:0.5rem;font-size:1rem;">Do you sign NDAs?</div>
+          <div style="color:var(--text-secondary);font-size:0.92rem;line-height:1.7;">Absolutely. I understand confidentiality requirements and am happy to sign NDAs before any discussions.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-logo">AC.</div>
+          <p class="footer-brand-desc">Full-Stack Developer specializing in React, Next.js, Blockchain, and Generative AI. Building products that matter.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" title="GitHub">&#128025;</a>
+            <a href="#" class="social-link" title="LinkedIn">&#128188;</a>
+            <a href="#" class="social-link" title="Twitter">&#128038;</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-nav-title">Navigation</div>
+          <div class="footer-nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-nav-title">Expertise</div>
+          <div class="footer-nav-links">
+            <a href="#">React / Next.js</a>
+            <a href="#">Node.js</a>
+            <a href="#">Blockchain / DeFi</a>
+            <a href="#">LangChain / RAG</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2024 Alex Carter. All rights reserved.</span>
+        <span class="footer-love">Made with <span style="color:#ff6584;">&#10084;</span> and lots of &#9749;</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

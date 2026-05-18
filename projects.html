@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Alex Carter</title>
+  <meta name="description" content="Portfolio projects by Alex Carter — Full-Stack, Blockchain, and AI engineering work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">AC.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <span class="toggle-icon">&#9728;</span>
+          <span class="toggle-icon-dark">&#9790;</span>
+        </button>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <span class="section-label">My Work</span>
+      <h1 class="section-title" style="margin-top:0.8rem;">Featured <span class="gradient-text">Projects</span></h1>
+      <p class="section-desc">Real-world solutions built with modern stacks — from blockchain protocols to AI-powered platforms.</p>
+
+      <div class="filter-bar" style="margin-top:2rem;">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="ai">Generative AI</button>
+        <button class="filter-btn" data-filter="blockchain">Blockchain</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="nextjs">Next.js</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <section class="section">
+    <div class="container">
+      <div class="projects-grid">
+
+        <!-- Project 1 - AI -->
+        <div class="project-card featured reveal" data-category="ai">
+          <div class="project-img-placeholder" style="height:260px; background: linear-gradient(135deg, rgba(108,99,255,0.2), rgba(0,212,170,0.2));">
+            <span style="font-size:5rem;">&#129302;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+              <button class="project-link-btn">Live Demo &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">&#11088; Featured &bull; Generative AI</div>
+            <h3 class="project-title">AI Document Intelligence Platform</h3>
+            <p class="project-desc">
+              Enterprise-grade RAG system that ingests PDFs, Notion pages, and web URLs into a vector store (Pinecone),
+              then answers natural language queries with precise citations. Built with LangChain orchestration,
+              GPT-4 as the reasoning engine, and a Next.js chat interface with streaming responses.
+              Processes 1M+ tokens/day for 500+ enterprise users.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">LangChain</span>
+              <span class="project-tag">RAG</span>
+              <span class="project-tag">Next.js 14</span>
+              <span class="project-tag">GPT-4</span>
+              <span class="project-tag">Pinecone</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">TypeScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 - Blockchain -->
+        <div class="project-card reveal" data-category="blockchain">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(255,101,132,0.2), rgba(108,99,255,0.2));">
+            <span>&#9939;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+              <button class="project-link-btn">Live Demo &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Blockchain / DeFi</div>
+            <h3 class="project-title">DeFi Yield Aggregator</h3>
+            <p class="project-desc">
+              Smart contract protocol that automatically routes user deposits to the highest-yielding strategies
+              across Aave, Compound, and Curve. React/Web3.js dashboard shows real-time APY, TVL, and portfolio performance.
+              Achieved $2M+ TVL with 0 security incidents post-audit.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Solidity</span>
+              <span class="project-tag">Ethereum</span>
+              <span class="project-tag">Web3.js</span>
+              <span class="project-tag">Hardhat</span>
+              <span class="project-tag">React.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 - Full-Stack -->
+        <div class="project-card reveal reveal-delay-1" data-category="fullstack">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(0,212,170,0.2), rgba(108,99,255,0.15));">
+            <span>&#128722;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+              <button class="project-link-btn">Live Demo &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Full-Stack</div>
+            <h3 class="project-title">Multi-Vendor E-Commerce Platform</h3>
+            <p class="project-desc">
+              Scalable marketplace supporting 200+ vendors with real-time inventory management, Stripe Connect payouts,
+              Next.js 14 SSR product pages, and a Node.js microservices backend.
+              Handles 10k+ daily active users with 99.9% uptime.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">Stripe</span>
+              <span class="project-tag">Redis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 - AI / Next.js -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(108,99,255,0.15), rgba(255,101,132,0.15));">
+            <span>&#127760;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Generative AI</div>
+            <h3 class="project-title">AI Content Generation SaaS</h3>
+            <p class="project-desc">
+              Multi-modal content platform generating SEO blog posts, social media captions, and ad copy using
+              fine-tuned LLMs. Includes tone control, brand voice training, and a Next.js admin dashboard.
+              300+ active subscribers at launch.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">OpenAI</span>
+              <span class="project-tag">LangChain</span>
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Stripe</span>
+              <span class="project-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 - Blockchain NFT -->
+        <div class="project-card reveal reveal-delay-1" data-category="blockchain">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(0,212,170,0.15), rgba(255,101,132,0.15));">
+            <span>&#127912;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+              <button class="project-link-btn">OpenSea &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Blockchain / NFT</div>
+            <h3 class="project-title">NFT Marketplace with Royalties</h3>
+            <p class="project-desc">
+              Full-featured NFT marketplace with lazy minting, on-chain royalty enforcement (ERC-2981),
+              auction mechanics, and IPFS metadata storage. Integrated MetaMask, WalletConnect, and Coinbase Wallet.
+              500+ NFTs traded in first month.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Solidity</span>
+              <span class="project-tag">ERC-721</span>
+              <span class="project-tag">IPFS</span>
+              <span class="project-tag">Ethers.js</span>
+              <span class="project-tag">React</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 - Next.js -->
+        <div class="project-card reveal reveal-delay-2" data-category="nextjs">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(108,99,255,0.12), rgba(0,212,170,0.12));">
+            <span>&#128202;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+              <button class="project-link-btn">Live Demo &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Next.js / Full-Stack</div>
+            <h3 class="project-title">SaaS Analytics Dashboard</h3>
+            <p class="project-desc">
+              Real-time business analytics platform with interactive charts, custom report builder, and
+              multi-workspace support. Next.js 14 App Router, server actions, and PostgreSQL with
+              Prisma ORM. Onboarded 50+ companies post-launch.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js 14</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Prisma</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Chart.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7 - Full-Stack -->
+        <div class="project-card reveal" data-category="fullstack">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(255,101,132,0.12), rgba(0,212,170,0.15));">
+            <span>&#128172;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Full-Stack / Real-time</div>
+            <h3 class="project-title">Real-time Team Collaboration App</h3>
+            <p class="project-desc">
+              Slack-inspired messaging platform with channels, threads, file sharing, and video calls.
+              Built with Node.js + Socket.io for real-time events, React frontend, and MongoDB Atlas.
+              Deployed on AWS ECS with auto-scaling.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">Socket.io</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 8 - AI RAG -->
+        <div class="project-card reveal reveal-delay-1" data-category="ai">
+          <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(0,212,170,0.18), rgba(108,99,255,0.18));">
+            <span>&#129504;</span>
+            <div class="project-img-overlay">
+              <button class="project-link-btn">GitHub &uarr;</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Generative AI / RAG</div>
+            <h3 class="project-title">Legal AI Research Assistant</h3>
+            <p class="project-desc">
+              Domain-specific RAG pipeline for legal research that indexes case law, statutes, and
+              contracts. Uses hybrid semantic + keyword search (BM25 + embeddings) for high-precision
+              retrieval. Reduces research time by 70% for law firm clients.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">LangChain</span>
+              <span class="project-tag">RAG</span>
+              <span class="project-tag">ChromaDB</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">Python</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="section section-alt">
+    <div class="container" style="text-align:center;">
+      <div class="reveal">
+        <span class="section-label">Let's Build Together</span>
+        <h2 class="section-title" style="margin-top:0.8rem;">Have a <span class="gradient-text">Project in Mind?</span></h2>
+        <p class="section-desc" style="margin-bottom:2rem;">I'm open to freelance, contract, and full-time opportunities. Let's create something remarkable.</p>
+        <a href="contact.html" class="btn btn-primary" style="font-size:1rem; padding:1rem 2.5rem;">Start a Conversation &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-logo">AC.</div>
+          <p class="footer-brand-desc">Full-Stack Developer specializing in React, Next.js, Blockchain, and Generative AI. Building products that matter.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" title="GitHub">&#128025;</a>
+            <a href="#" class="social-link" title="LinkedIn">&#128188;</a>
+            <a href="#" class="social-link" title="Twitter">&#128038;</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-nav-title">Navigation</div>
+          <div class="footer-nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-nav-title">Expertise</div>
+          <div class="footer-nav-links">
+            <a href="#">React / Next.js</a>
+            <a href="#">Node.js</a>
+            <a href="#">Blockchain / DeFi</a>
+            <a href="#">LangChain / RAG</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2024 Alex Carter. All rights reserved.</span>
+        <span class="footer-love">Made with <span style="color:#ff6584;">&#10084;</span> and lots of &#9749;</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
